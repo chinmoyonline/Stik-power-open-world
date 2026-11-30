@@ -26,4 +26,4 @@ jobs:
       run: |
         npm install
         npx webpack
-        npm install -D webpack-cli
+        npm install -D webpack-cli -y
